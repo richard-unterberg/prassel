@@ -1,3 +1,5 @@
+![prassel.dev logo](https://prassel.dev/favicon/apple-touch-icon.png)
+
 # prassel.dev
 
 Prassel is a web scanning tool. Paste a URL to see which technologies Prassel can detect, how the page scores in PageSpeed Insights, and where there’s room for improvement. It works like wappalyzer but adds some extra details about the requested page.
