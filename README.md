@@ -6,8 +6,10 @@ Visit: [prassel.dev](https://prassel.dev) 🚢
 
 “Prassel” [ˈprasːɛl] is a Swedish word meaning “rustle” or “noise.” It's also as dish named “Prasselkuchen”, a delicious pastry topped with sweet, crumbly dough clusters.
 
-> ⚠️ This repo is for collecting issues, reports, Q&A stuff. it does not contain currently closed source code.
-
 [Issues, Bugs, Feedback](https://github.com/richard-unterberg/prassel/issues)
 
+> ⚠️ This repo is for collecting issues, reports, Q&A stuff. it does not contain currently closed source code.
+
 __The closed code can be lifted to public as soon security concerns are abstracted enough. But for now the best you can do is to pass feedback about data visualization, ux, ui, reposive, bugs and other improvements or support.__
+
+Cheers
